@@ -1,0 +1,3 @@
+# OpenMP
+
+## Uso e Instalación
