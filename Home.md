@@ -14,7 +14,7 @@ Ahora bien para poder realizar la instalación de OpenMP es necesario realizar l
 
 1. Descargar MinGW con cada uno de pluggings para obtener el compilador gcc y todo el Package g++.
 
-2.Ejecutar en consola el comando g++ -v para verificar el estado en el que se encuentra y después utilizarlo como tal.
+ 2.Ejecutar en consola el comando g++ -v para verificar el estado en el que se encuentra y después utilizarlo como tal.
 
 3.Ejecutar en consola el comando gcc para verificar que este funcionando el compilador.
 
@@ -22,5 +22,5 @@ Ahora bien para poder realizar la instalación de OpenMP es necesario realizar l
 
 5. Una vez listo el compilador únicamente se necesita compilar el programa por medio del comando _gcc -fopenmp nombreDelCódigo.c_ 
 
-6. Consultar la documentación de OpenMP para ver las diferentes funciones con las que cuenta.
+ 6. Consultar la documentación de OpenMP para ver las diferentes funciones con las que cuenta.
 
