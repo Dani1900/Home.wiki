@@ -4,7 +4,7 @@ Como ya se menciono en la introducción, se irán presentando diferentes prácti
 
 Para esto, se harán dos pruebas, la primera de ellas sin paralelizar y la segunda con el código paralelizado utilizando **OpenMP**. Antes de comenzar con la explicación de cada uno de los códigos aclarar que ambos programas están escritos en lenguaje C.
 
-## Conversión a Escala de Grises sin paralelizar.
+## Conversión a Escala de Grises.
 
 `#include <stdio.h>
 #include <stdlib.h>`
@@ -49,9 +49,46 @@ Finalmente, recordar cerrar los archivas que previamente habíamos abierto para 
     fclose(outputImage);
     return 0;`
 
-## Conversión a Escala de Grises con paralelización.
+A continuación podemos ver la comparación de imágenes entre la original y el resultado del proceso de conversión a escala de grises.
 
-Ahora bien, como se menciono desde la introducción a este espacio, el objetivo de todo esto es presentar el funcionamiento de la API de OpenMP y los diferentes usos y ventajas que se le pueden dar, por lo que en esta ocasión utilizaremos OpenMP para hacer que el programa este paralelizado al momento de hacer el procesamiento de imágenes.
+![Imagen Original]()
+
+## Conversión a Escala de Grises implementando Malloc.
+
+Ahora bien, si es cierto que la conversión de imagen a escala de grises resultó satisfactoria también es cierto que este proceso puede mejorarse todavía más por medio de  otras "herramientas" si así se le pueden denominar y todo esto se hará con el fin de ver una comparación entre un proceso y otro.
+
+Como primer paso, al igual que el caso anterior se necesitara de las librerías estándar de C y el abrir los archivos sobre los que se estarán trabajando.
+
+`#include <stdio.h>
+#include <stdlib.h>` 
+
+` FILE *image, *outputImage, *lecturas;
+    image = fopen("sample.bmp","rb");          //Imagen original a transformar
+    outputImage = fopen("img2_dd.bmp","wb");    //Imagen transformada`
+
+Una vez hecho esto, se debe declarar las variables con las que se estará trabajando en todo el proceso, la diferencia esta vez es que se estará trabajando ya en especifico con lo que es el alto y el ancho de la imagen a procesar.
+
+`long ancho;
+    long alto;
+    unsigned char r, g, b;               //Pixel
+    unsigned char* ptr;`
+
+Después, al igual que en el caso anterior, lo que sigue es trabajar con lo que es la cabecera de la nueva imagen a desarrollar pero con la diferencia de que esta vez la forma en como la asigna es diferente ya que ....
+
+`unsigned char xx[54];
+    int cuenta = 0;
+    for(int i=0; i<54; i++) {
+      xx[i] = fgetc(image);
+      fputc(xx[i], outputImage);   //Copia cabecera a nueva imagen
+    }`
+
+
+
+
+
+
+
+
 
 
 
