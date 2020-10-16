@@ -51,6 +51,7 @@ Finalmente, recordar cerrar los archivas que previamente habíamos abierto para 
 
 ## Conversión a Escala de Grises con paralelización.
 
+Ahora bien, como se menciono desde la introducción a este espacio, el objetivo de todo esto es presentar el funcionamiento de la API de OpenMP y los diferentes usos y ventajas que se le pueden dar, por lo que en esta ocasión utilizaremos OpenMP para hacer que el programa este paralelizado al momento de hacer el procesamiento de imágenes.
 
 
 
