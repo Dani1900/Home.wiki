@@ -82,6 +82,8 @@ Después, al igual que en el caso anterior, lo que sigue es trabajar con lo que 
       fputc(xx[i], outputImage);   //Copia cabecera a nueva imagen
     }`
 
+Una vez que este lista la cabecera lo siguiente es obtener lo que son los valores tanto del ancho como del alto de la imagen, como se puede ver en la siguiente imagen podemos observar que 
+
 
 
 
